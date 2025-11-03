@@ -1,0 +1,237 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  body {
+    background-color: #f5f5f5
+  }
+  html{
+    scroll-behavior: smooth;
+    
+  }
+
+  /* <!-- start of home section //////////// --> */
+  .home {
+    background-image: url("../images/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1;
+ 
+  }
+  .home .home-content h1  {
+    color: white;
+    font-size: 80px;
+
+    
+
+  }
+  .layer {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+  
+    z-index: 2;
+    background-color: rgb(0, 0, 0,0.5 );
+  }
+/* 
+  <!-- end of home section //////////// --> */
+
+  /* <!-- start  of  navbar //////////// --> */
+nav .navbar-nav .nav-link.active, nav .navbar-nav .nav-link.show {
+   position:relative ;
+}
+.navbar {    background: rgba(0, 0, 0, 0.9);}
+nav .navbar-nav .nav-link.active::before {
+   content: "";
+    position: absolute;
+    height: 2px;
+    width: 85%;
+    background-color: aqua;
+    bottom: 0;
+    left: 0;
+    
+
+}
+/* <!-- end of  navbar //////////// --> */
+.about {
+  background-color: ghostwhite;
+}
+/* 
+<!-- start of service section //////////// --> */
+.progress-bar {
+  background-color: #007bff;
+  
+
+}
+.progress, .progress-stacked {padding: 0    !important;
+}
+.service {background-color: ghostwhite;}
+.service  h2  {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.service p {
+  text-align: center;
+}
+.service .container .demo {
+  background-color: white;
+  padding: 25px;
+  
+  border-radius: 20px;
+  box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+.service .container .demo .icon-holder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    width: fit-content;
+    padding: 20px;
+    
+    
+    font-size: 2rem;
+    border-radius: 50%;
+
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 0 0 10px #0078ff;
+    transition: all 0.5s;
+}
+.service .container .demo:hover .icon-holder {
+  box-shadow: 0 0 0 10px #cfe5feed;
+  background-color: #0078ff;
+}
+/* End of service section  //////////////////*/
+
+/* start of service footer  //////////////////*/
+.service .service-footer{
+  background-image: url(../images/counters-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  padding: 8rem 0;
+ 
+}
+.service .service-footer::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #0078ff;
+  opacity: 0.5;
+}
+.service .service-footer .inner {
+ 
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 20px;
+  
+  position: relative;
+  z-index: 3;
+}
+.service .service-footer .inner .icon-holder {
+  border-radius: 50%;
+  border: solid 10px rgba(245, 245, 245, 0.796);
+  height: 70px;
+  width: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* End of service footer  //////////////////*/
+
+/* <!-- start of portofolio section //////////// --> */
+.portofolio{
+  background-color: #f5f5f5 ;
+}
+.portofolio .container {
+  background-color: #f5f5f5 ;
+  
+  
+}
+
+
+.portofolio .container .inner {
+ 
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  background-color: #f5f5f5 ;
+  border: none;
+  border-radius: 0; 
+  
+  
+ 
+}
+.portofolio .container .inner .img-holder {
+  overflow: hidden;
+  border: none ;
+  
+}
+.portofolio .container .inner img {
+  transition: all 0.7s ease;
+
+}
+.portofolio .container .inner:hover img {
+  transform:scale(1.3);
+}
+
+.portofolio .portofolio-carosel {
+  background-image: url(../images/overlay-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+
+}
+.portofolio .portofolio-carosel .container {
+ background-color: transparent;
+
+
+  padding: 100px 0;
+  position: relative;
+  z-index: 2;
+}
+.portofolio .portofolio-carosel .container .img-holder {
+ 
+
+
+ width: fit-content;
+  
+ 
+
+}
+.portofolio .portofolio-carosel .container .img-holder img{
+  border: solid 1px transparent;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+}
+
+.portofolio .portofolio-carosel::before {
+  content: "";
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+width: 100%;
+background-color: #0078ff;
+opacity: 0.5;
+z-index: 1;
+
+}
+
+
+
+
+
+
+/* <!-- End of portofolio section //////////// --> */
